@@ -52,6 +52,9 @@ flowchart LR
 
 ```text
 SmartEdu_advisor/
+├── data/
+│   └── raw/
+│       └── StudentPerformanceFactors.csv   # Dữ liệu đầu vào chính
 ├── create_db.py                            # Khởi tạo cơ sở dữ liệu
 ├── config.yaml                             # Cấu hình tham số hệ thống & mô hình
 ├── requirements.txt                        # Danh sách thư viện phụ thuộc
