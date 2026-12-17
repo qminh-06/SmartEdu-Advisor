@@ -1,10 +1,6 @@
-# SmartEdu_advisor
+# SmartEdu Advisor
 
-> **Student Academic Performance Classification with Explainable AI (XAI) & Generative AI Advisory**
-
-SmartEdu_advisor là hệ thống phân loại kết quả học tập 4 mức (*Needs Improvement, Average, Good, Excellent*) kết hợp **Explainable AI (LIME)** để chẩn đoán nguyên nhân gốc rễ và **Generative AI (Gemini 2.0 Flash / Groq Llama 3.3 70B)** để tự động tạo lộ trình tư vấn học tập cá nhân hóa.
-
----
+SmartEdu Advisor là hệ thống phân loại kết quả học tập 4 mức (*Needs Improvement, Average, Good, Excellent*) kết hợp **Explainable AI (LIME)** để chẩn đoán nguyên nhân gốc rễ và **Generative AI (Gemini 2.0 Flash / Groq Llama 3.3 70B)** để tự động tạo lộ trình tư vấn học tập cá nhân hóa.
 
 ## Tính năng nổi bật
 
@@ -12,8 +8,6 @@ SmartEdu_advisor là hệ thống phân loại kết quả học tập 4 mức (
 - **Chẩn đoán nguyên nhân gốc rễ (XAI - LIME)**: Tách bạch **Retention Factors** (yếu tố giữ vững điểm số) và **Risk Factors** (yếu tố kéo điểm xuống) cho từng sinh viên.
 - **Tư vấn cá nhân hóa (GenAI)**: Chuyển hóa trọng số toán học từ LIME thành kế hoạch hành động cụ thể qua **Gemini 2.0 Flash** và **Groq Llama 3.3 70B**.
 - **Dashboard & Báo cáo tự động**: Giao diện **Streamlit** trực quan hỗ trợ 3 nhóm hồ sơ điển hình (*Low Income, High Income, Burnout-risk*) cùng báo cáo chẩn đoán tự động.
-
----
 
 ## Kiến trúc Hệ thống (4-Layer Architecture)
 
@@ -33,8 +27,6 @@ flowchart LR
 | **Advisory Layer** | `src/advisory_layer.py` | Kết hợp `prompts/` và trọng số LIME để gọi Gemini 2.0 Flash / Groq Llama 3.3 70B |
 | **UI & Pipeline** | `src/app/app.py`, `src/main.py` | Giao diện Streamlit Dashboard và luồng chạy backend tự động |
 
----
-
 ## Tech Stack
 
 | Thành phần | Công nghệ sử dụng |
@@ -45,8 +37,6 @@ flowchart LR
 | **Generative AI** | Google GenAI (`Gemini 2.0 Flash`), Groq API (`Llama-3.3-70b`) |
 | **Giao diện** | Streamlit |
 | **Xử lý dữ liệu** | Pandas, NumPy |
-
----
 
 ## Cấu trúc thư mục
 
@@ -72,8 +62,6 @@ SmartEdu_advisor/
 │   └── utils.py                            # Các hàm tiện ích dùng chung
 └── README.md
 ```
-
----
 
 ## Hướng dẫn cài đặt & Chạy ứng dụng
 
@@ -109,4 +97,3 @@ python -m src.main
 # Khởi chạy Streamlit Dashboard
 streamlit run src/app/app.py
 ```
-Nhấn `Ctrl + C` trong terminal để dừng ứng dụng.
