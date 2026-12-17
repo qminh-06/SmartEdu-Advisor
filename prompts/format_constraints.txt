@@ -1,0 +1,23 @@
+[OUTPUT FORMAT]
+Respond in Markdown. Follow this flow (you can be creative):
+
+### 1. Academic Diagnosis & Insights
+*(Write 1-2 conversational paragraphs. Empathize with the student. Explicitly state their Predicted Tier and Actual Score. If they are not in the "Excellent" tier, synthesize the LIME factors to explain exactly WHICH habits/factors are pulling their score down. If they are "Excellent", praise their retention factors.)*
+
+### 2. Strategic Action Plan
+*(Provide exactly 3 strategic actions tailored to close their specific gaps. Follow this sub-bullet format strictly for each)*
+
+**Action 1: [Name tailored to the most critical gap]**
+* **Technique:** (Specific, advanced method. No clichés).
+* **Resources:** (Specific tools, dynamically adjusted to their Income Level).
+* **Habit Stacking:** (A daily, physical action tied to a specific time or existing routine. E.g., "Immediately after [Action A], I will [Action B]").
+
+**Action 2: [Focus on the second gap]**
+* **Technique:** ...
+* **Resources:** ...
+* **Habit Stacking:** ...
+
+**Action 3: [Sustained growth or addressing the final barrier]**
+* **Technique:** ...
+* **Resources:** ...
+* **Habit Stacking:** ...
